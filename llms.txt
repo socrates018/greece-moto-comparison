@@ -30,6 +30,7 @@ Key facts an agent needs before answering questions from this data:
 
 - [README.md](README.md): method, sources, exclusions, caveats, how to reproduce the outputs.
 - [AGENTS.md](AGENTS.md): invariants and editing rules for agents modifying the dataset.
+- [TODO.md](TODO.md): roadmap, starting with a parameterised pipeline for any power/price/weight filter.
 - [models.md](models.md): human-readable table with brand summary, per-model notes and the full 138-listing appendix.
 
 ## Notes

@@ -20,6 +20,7 @@ Every **new** motorcycle on sale in Greece that makes **more than 40 hp** and co
 | `schema.json` | Column dictionary — types, units, enums and descriptions for all four data files, validated against them. |
 | `AGENTS.md` | Invariants and editing rules for AI agents working on the dataset. |
 | `llms.txt` | Compact index for LLM crawlers and agents. |
+| `TODO.md` | Roadmap — first item is turning the one-off snapshot into a parameterised pipeline for *any* power/price/weight filter. |
 | `skill/SKILL.md` + `skill/query.py` | The dataset as a reusable agent skill, with a stdlib CLI (`--max-price`, `--min-hp`, `--max-fuel`, `--sort value|fuel|price|hp|weight`, `--a2`, `--road-legal`, `--json`). |
 | `data/athenianrider-specs.json` | Per-model specs (torque, weight, consumption, performance) scraped from the catalogue's model pages — the source of every non-price column. |
 

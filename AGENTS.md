@@ -62,6 +62,12 @@ Both scripts use only the Python standard library and make no network calls.
 - `a2_legal` is derived mechanically (≤ 35 kW **and** ≤ 0.2 kW/kg). A `no` does not mean no
   restricted version exists.
 
+## Where this is going
+
+`TODO.md` tracks the roadmap. The P0 item matters most: the filters are currently frozen in the
+inputs, so a different question ("what is under €6,000 with 30 hp?") needs a re-scrape. If you are
+asked to generalise, start there rather than adding special cases to `build_list.py`.
+
 ## Do not
 
 - Do not present the prices as current. They are a snapshot with a date in every file.
