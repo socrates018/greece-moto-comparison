@@ -17,6 +17,9 @@ Every **new** motorcycle on sale in Greece that makes **more than 40 hp** and co
 | `build_list.py` | Regenerates `models.md` and `models.csv` from `models138.json`: `python3 build_list.py`. |
 | `models_specs_by_value.csv` | Identical rows and columns to `models_specs.csv`, re-ordered by horsepower per €1,000 (best value first: CFMOTO 675 NK, 13.8 hp/€1k). |
 | `build_specs.py` | Regenerates both spec CSVs from `models.csv` + the scraped spec cache. |
+| `schema.json` | Column dictionary — types, units, enums and descriptions for all four data files, validated against them. |
+| `AGENTS.md` | Invariants and editing rules for AI agents working on the dataset. |
+| `llms.txt` | Compact index for LLM crawlers and agents. |
 | `data/athenianrider-specs.json` | Per-model specs (torque, weight, consumption, performance) scraped from the catalogue's model pages — the source of every non-price column. |
 
 ## Reproduce it
