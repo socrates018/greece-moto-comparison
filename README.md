@@ -20,6 +20,7 @@ Every **new** motorcycle on sale in Greece that makes **more than 40 hp** and co
 | `schema.json` | Column dictionary — types, units, enums and descriptions for all four data files, validated against them. |
 | `AGENTS.md` | Invariants and editing rules for AI agents working on the dataset. |
 | `llms.txt` | Compact index for LLM crawlers and agents. |
+| `skill/SKILL.md` + `skill/query.py` | The dataset as a reusable agent skill, with a stdlib CLI (`--max-price`, `--min-hp`, `--max-fuel`, `--sort value|fuel|price|hp|weight`, `--a2`, `--road-legal`, `--json`). |
 | `data/athenianrider-specs.json` | Per-model specs (torque, weight, consumption, performance) scraped from the catalogue's model pages — the source of every non-price column. |
 
 ## Reproduce it
@@ -29,6 +30,13 @@ Pure standard-library Python, no dependencies, no network calls:
 ```bash
 python3 build_list.py    # models138.json      -> models.md, models.csv
 python3 build_specs.py   # models.csv + data/   -> models_specs.csv, models_specs_by_value.csv
+```
+
+Query it without writing code:
+
+```bash
+python3 skill/query.py --max-price 7000 --min-hp 45 --sort value
+python3 skill/query.py --category adventure --max-kg 200 --road-legal
 ```
 
 Re-running either script reproduces the committed files byte-for-byte. To refresh the data,

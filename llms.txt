@@ -21,6 +21,11 @@ Key facts an agent needs before answering questions from this data:
 - [models138.json](models138.json): raw catalogue scrape, 138 unmerged listings.
 - [schema.json](schema.json): column dictionary with types, units and enums for every file.
 
+## Skill
+
+- [skill/SKILL.md](skill/SKILL.md): the dataset packaged as an agent skill — when to use it, the eight rules that change an answer, and query recipes.
+- [skill/query.py](skill/query.py): stdlib CLI, e.g. `python3 skill/query.py --max-price 7000 --min-hp 45 --sort value`.
+
 ## Docs
 
 - [README.md](README.md): method, sources, exclusions, caveats, how to reproduce the outputs.
