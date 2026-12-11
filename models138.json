@@ -1,0 +1,1244 @@
+[
+ {
+  "brand": "APRILIA",
+  "model": "RS 457",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/aprilia/models/rs-457-3490",
+  "price": 7000,
+  "cc": 457.0,
+  "ps": 47.6,
+  "kg": 175.0
+ },
+ {
+  "brand": "APRILIA",
+  "model": "TUONO 457",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/aprilia/models/tuono-457-3931",
+  "price": 6200,
+  "cc": 457.0,
+  "ps": 47.6,
+  "kg": 175.0
+ },
+ {
+  "brand": "BAJAJ",
+  "model": "DOMINAR 400 ABS TOUR",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/bajaj/models/dominar-400-abs-tour-2708",
+  "price": 4680,
+  "cc": 373.0,
+  "ps": 40.0,
+  "kg": 187.0
+ },
+ {
+  "brand": "BENDA",
+  "model": "CHICHILLA 500",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/benda/models/chichilla-500-4499",
+  "price": 6390,
+  "cc": 475.0,
+  "ps": 47.6,
+  "kg": 215.0
+ },
+ {
+  "brand": "BENELLI",
+  "model": "LEONCINO 800",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/benelli/models/leoncino-800-2663",
+  "price": 7900,
+  "cc": 754.0,
+  "ps": 76.2,
+  "kg": 222.0
+ },
+ {
+  "brand": "BENELLI",
+  "model": "LEONCINO 800 TRAIL",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/benelli/models/leoncino-800-trail-4363",
+  "price": 7900,
+  "cc": 754.0,
+  "ps": 76.2,
+  "kg": 222.0
+ },
+ {
+  "brand": "BENELLI",
+  "model": "TRK 702",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/benelli/models/trk-702?model=4393",
+  "price": 7100,
+  "cc": 698.0,
+  "ps": 70.0,
+  "kg": 215.0
+ },
+ {
+  "brand": "BENELLI",
+  "model": "TRK 702 X",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/benelli/models/trk-702?model=2931",
+  "price": 7490,
+  "cc": 698.0,
+  "ps": 70.0,
+  "kg": 218.0
+ },
+ {
+  "brand": "BMW",
+  "model": "F 450 GS",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/bmw/models/f-450-gs-4366",
+  "price": 7090,
+  "cc": 420.0,
+  "ps": 48.0,
+  "kg": 178.0
+ },
+ {
+  "brand": "BMW",
+  "model": "F 450 RR",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/bmw/models/f-450-rr-4560",
+  "price": 6790,
+  "cc": 420.0,
+  "ps": 48.0,
+  "kg": 177.0
+ },
+ {
+  "brand": "CFMOTO",
+  "model": "450 CL-C",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/cfmoto/models/450cl-c?model=3844",
+  "price": 5890,
+  "cc": 449.0,
+  "ps": 40.0,
+  "kg": 181.0
+ },
+ {
+  "brand": "CFMOTO",
+  "model": "450 CL-C BOBBER",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/cfmoto/models/450cl-c?model=3845",
+  "price": 6190,
+  "cc": 449.0,
+  "ps": 40.0,
+  "kg": 177.0
+ },
+ {
+  "brand": "CFMOTO",
+  "model": "450 MT",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/cfmoto/models/450-mt-3355",
+  "price": 6190,
+  "cc": 449.0,
+  "ps": 43.4,
+  "kg": 190.0
+ },
+ {
+  "brand": "CFMOTO",
+  "model": "450 NK",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/cfmoto/models/450-nk-3096",
+  "price": 4990,
+  "cc": 449.0,
+  "ps": 46.0,
+  "kg": 165.0
+ },
+ {
+  "brand": "CFMOTO",
+  "model": "450 SR",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/cfmoto/models/450-sr-2837",
+  "price": 5990,
+  "cc": 449.0,
+  "ps": 46.0,
+  "kg": 179.0
+ },
+ {
+  "brand": "CFMOTO",
+  "model": "675 NK",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/cfmoto/models/675-nk?model=3841",
+  "price": 6790,
+  "cc": 675.0,
+  "ps": 95.0,
+  "kg": 189.0
+ },
+ {
+  "brand": "CFMOTO",
+  "model": "675 NK A2",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/cfmoto/models/675-nk?model=4552",
+  "price": 6790,
+  "cc": 675.0,
+  "ps": 95.0,
+  "kg": 189.0
+ },
+ {
+  "brand": "CFMOTO",
+  "model": "675 SR-R",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/cfmoto/models/675-sr-r-3842",
+  "price": 7790,
+  "cc": 675.0,
+  "ps": 95.0,
+  "kg": 189.0
+ },
+ {
+  "brand": "CFMOTO",
+  "model": "675 SR-R A2",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/cfmoto/models/675-sr-r-3842?model=4553",
+  "price": 7790,
+  "cc": 675.0,
+  "ps": 95.0,
+  "kg": 189.0
+ },
+ {
+  "brand": "CFMOTO",
+  "model": "700 MT ADV",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/cfmoto/models/700-mt-adv-4391",
+  "price": 6790,
+  "cc": 693.0,
+  "ps": 68.0,
+  "kg": 240.0
+ },
+ {
+  "brand": "CYCLONE",
+  "model": "RX 600",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/cyclone/models/rx-600-4587",
+  "price": 4995,
+  "cc": 550.0,
+  "ps": 47.6,
+  "kg": null
+ },
+ {
+  "brand": "DAYTONA",
+  "model": "MAVERICK 510X",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/daytona/models/maverick-510x-4370",
+  "price": 5995,
+  "cc": 471.0,
+  "ps": 48.0,
+  "kg": 178.0
+ },
+ {
+  "brand": "HONDA",
+  "model": "CB 500 HORNET",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/honda/models/cb500-hornet?model=3591",
+  "price": 6650,
+  "cc": 471.0,
+  "ps": 47.6,
+  "kg": 188.0
+ },
+ {
+  "brand": "HONDA",
+  "model": "CB 500 HORNET E-CLUTCH",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/honda/models/cb500-hornet?model=4503",
+  "price": 7150,
+  "cc": 471.0,
+  "ps": 47.6,
+  "kg": 188.0
+ },
+ {
+  "brand": "HONDA",
+  "model": "CBR 500R",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/honda/models/cbr500r?model=2376",
+  "price": 7400,
+  "cc": 471.0,
+  "ps": 47.6,
+  "kg": 191.0
+ },
+ {
+  "brand": "HONDA",
+  "model": "CBR 500R E-CLUTCH",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/honda/models/cbr500r?model=4505",
+  "price": 7900,
+  "cc": 471.0,
+  "ps": 47.6,
+  "kg": 191.0
+ },
+ {
+  "brand": "HONDA",
+  "model": "CL 500",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/honda/models/cl-500-3029",
+  "price": 6750,
+  "cc": 471.0,
+  "ps": 47.0,
+  "kg": 192.0
+ },
+ {
+  "brand": "HONDA",
+  "model": "CMX 500 Rebel",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/honda/models/cmx-500-rebel-1599",
+  "price": 7350,
+  "cc": 471.0,
+  "ps": 47.0,
+  "kg": 190.0
+ },
+ {
+  "brand": "HONDA",
+  "model": "CMX 500 REBEL SPECIAL EDITION",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/honda/models/cmx-500-rebel-special-edition-2265",
+  "price": 7820,
+  "cc": 471.0,
+  "ps": 47.0,
+  "kg": 190.0
+ },
+ {
+  "brand": "HONDA",
+  "model": "NX500",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/honda/models/nx500?model=3310",
+  "price": 6990,
+  "cc": 471.0,
+  "ps": 47.6,
+  "kg": 196.0
+ },
+ {
+  "brand": "HONDA",
+  "model": "NX500 E-CLUTCH",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/honda/models/nx500?model=4509",
+  "price": 7490,
+  "cc": 471.0,
+  "ps": 47.6,
+  "kg": 196.0
+ },
+ {
+  "brand": "HUSQVARNA",
+  "model": "SVARTPILEN 401 MY23",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/husqvarna/models/svartpilen-401-my23-3565",
+  "price": 5090,
+  "cc": 398.0,
+  "ps": 44.8,
+  "kg": 159.0
+ },
+ {
+  "brand": "HUSQVARNA",
+  "model": "SVARTPILEN 401 MY24",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/husqvarna/models/svartpilen-401-my24-1703",
+  "price": 5490,
+  "cc": 398.0,
+  "ps": 44.8,
+  "kg": 159.0
+ },
+ {
+  "brand": "HUSQVARNA",
+  "model": "VITPILEN 401 MY24",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/husqvarna/models/vitpilen-401-my24-3543",
+  "price": 5490,
+  "cc": 398.0,
+  "ps": 45.0,
+  "kg": 154.5
+ },
+ {
+  "brand": "HYOSUNG",
+  "model": "SPEED CRUISER CV650",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/hyosung/models/speed-cruiser-cv650-3470",
+  "price": 7999,
+  "cc": 647.0,
+  "ps": 72.0,
+  "kg": 240.0
+ },
+ {
+  "brand": "KAWASAKI",
+  "model": "ELIMINATOR 500",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kawasaki/models/eliminator-500?model=3385",
+  "price": 7395,
+  "cc": 451.0,
+  "ps": 45.4,
+  "kg": 176.0
+ },
+ {
+  "brand": "KAWASAKI",
+  "model": "ELIMINATOR 500 MY25",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kawasaki/models/eliminator-500?model=4352",
+  "price": 7295,
+  "cc": 451.0,
+  "ps": 45.4,
+  "kg": 176.0
+ },
+ {
+  "brand": "KAWASAKI",
+  "model": "ELIMINATOR 500 SE",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kawasaki/models/eliminator-500?model=3386",
+  "price": 7695,
+  "cc": 451.0,
+  "ps": 45.4,
+  "kg": 177.0
+ },
+ {
+  "brand": "KAWASAKI",
+  "model": "KLE 500",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kawasaki/models/kle500-451?model=4353",
+  "price": 6895,
+  "cc": 451.0,
+  "ps": 45.4,
+  "kg": 195.0
+ },
+ {
+  "brand": "KAWASAKI",
+  "model": "KLE 500 SE",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kawasaki/models/kle500-451?model=4115",
+  "price": 7495,
+  "cc": 451.0,
+  "ps": 45.4,
+  "kg": 195.0
+ },
+ {
+  "brand": "KAWASAKI",
+  "model": "NINJA 500",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kawasaki/models/ninja-500?model=3387",
+  "price": 7295,
+  "cc": 451.0,
+  "ps": 45.4,
+  "kg": 171.0
+ },
+ {
+  "brand": "KAWASAKI",
+  "model": "NINJA 500 SE",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kawasaki/models/ninja-500?model=3388",
+  "price": 7795,
+  "cc": 451.0,
+  "ps": 45.4,
+  "kg": 172.0
+ },
+ {
+  "brand": "KAWASAKI",
+  "model": "VERSYS 650 MY24",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kawasaki/models/versys-650?model=4535",
+  "price": 8495,
+  "cc": 649.0,
+  "ps": 67.0,
+  "kg": 219.0
+ },
+ {
+  "brand": "KAWASAKI",
+  "model": "Z 500",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kawasaki/models/z500?model=3389",
+  "price": 6695,
+  "cc": 451.0,
+  "ps": 45.4,
+  "kg": 167.0
+ },
+ {
+  "brand": "KAWASAKI",
+  "model": "Z 500 SE",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kawasaki/models/z500?model=3390",
+  "price": 6995,
+  "cc": 451.0,
+  "ps": 45.4,
+  "kg": 168.0
+ },
+ {
+  "brand": "KAWASAKI",
+  "model": "Z 650",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kawasaki/models/z650?model=1629",
+  "price": 7495,
+  "cc": 649.0,
+  "ps": 68.0,
+  "kg": 188.0
+ },
+ {
+  "brand": "KAWASAKI",
+  "model": "Z 650 S",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kawasaki/models/z650-s?model=4358",
+  "price": 8295,
+  "cc": 649.0,
+  "ps": 68.0,
+  "kg": 190.0
+ },
+ {
+  "brand": "KOVE",
+  "model": "450 RALLY",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kove/models/450-rally-3493",
+  "price": 7995,
+  "cc": 449.0,
+  "ps": 42.0,
+  "kg": 145.0
+ },
+ {
+  "brand": "KOVE",
+  "model": "625X MAX",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kove/models/625x-max-4541",
+  "price": 6995,
+  "cc": 581.0,
+  "ps": 63.0,
+  "kg": 221.0
+ },
+ {
+  "brand": "KOVE",
+  "model": "625X PRO",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kove/models/625x-pro-4492",
+  "price": 6495,
+  "cc": 581.0,
+  "ps": 63.0,
+  "kg": 221.0
+ },
+ {
+  "brand": "KOVE",
+  "model": "800X PRO",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kove/models/800x?model=3451",
+  "price": 7995,
+  "cc": 799.0,
+  "ps": 95.0,
+  "kg": 190.0
+ },
+ {
+  "brand": "KOVE",
+  "model": "800X PRO UP",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kove/models/800x?model=4385",
+  "price": 7995,
+  "cc": 799.0,
+  "ps": 95.0,
+  "kg": 190.0
+ },
+ {
+  "brand": "KOVE",
+  "model": "800X RALLY",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kove/models/800x?model=4025",
+  "price": 7695,
+  "cc": null,
+  "ps": 95.0,
+  "kg": 176.0
+ },
+ {
+  "brand": "KOVE",
+  "model": "800X TOURING",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kove/models/800x?model=4384",
+  "price": 7995,
+  "cc": 799.0,
+  "ps": 95.0,
+  "kg": 195.0
+ },
+ {
+  "brand": "KOVE",
+  "model": "MAVERICK 510X",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kove/models/maverick-510x-4026",
+  "price": 5995,
+  "cc": 498.0,
+  "ps": 48.0,
+  "kg": 178.0
+ },
+ {
+  "brand": "KOVE",
+  "model": "MX 250",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kove/models/mx-250-4081",
+  "price": 5950,
+  "cc": 249.0,
+  "ps": 41.0,
+  "kg": 101.0
+ },
+ {
+  "brand": "KOVE",
+  "model": "MX 450",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/kove/models/mx-450-4082",
+  "price": 6450,
+  "cc": 449.0,
+  "ps": 65.0,
+  "kg": 102.0
+ },
+ {
+  "brand": "KTM",
+  "model": "390 ADVENTURE MY22, MY23, MY24",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/ktm/models/390-adventure-373?model=2099",
+  "price": 4990,
+  "cc": 373.0,
+  "ps": 44.0,
+  "kg": 158.0
+ },
+ {
+  "brand": "KTM",
+  "model": "390 ADVENTURE R",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/ktm/models/390-adventure-399?model=4017",
+  "price": 6290,
+  "cc": 399.0,
+  "ps": 45.0,
+  "kg": 176.0
+ },
+ {
+  "brand": "KTM",
+  "model": "390 ADVENTURE SW MY23, MY24",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/ktm/models/390-adventure-373?model=3102",
+  "price": 5490,
+  "cc": 373.0,
+  "ps": 44.0,
+  "kg": 172.0
+ },
+ {
+  "brand": "KTM",
+  "model": "390 ADVENTURE X",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/ktm/models/390-adventure-399?model=4199",
+  "price": 5490,
+  "cc": 399.0,
+  "ps": 45.0,
+  "kg": 176.0
+ },
+ {
+  "brand": "KTM",
+  "model": "390 DUKE ABS MY23 BLACK",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/ktm/models/390-duke-abs-my23-black-370",
+  "price": 5690,
+  "cc": 373.0,
+  "ps": 44.0,
+  "kg": 139.0
+ },
+ {
+  "brand": "KTM",
+  "model": "390 DUKE ABS MY24 ORANGE, BLUE",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/ktm/models/390-duke-abs-my24-orange-blue-4181",
+  "price": 6290,
+  "cc": 373.0,
+  "ps": 44.0,
+  "kg": 139.0
+ },
+ {
+  "brand": "KTM",
+  "model": "390 DUKE ABS MY25",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/ktm/models/390-duke-abs-my25-4515",
+  "price": 6680,
+  "cc": 373.0,
+  "ps": 44.0,
+  "kg": 139.0
+ },
+ {
+  "brand": "KTM",
+  "model": "390 ENDURO R",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/ktm/models/390-enduro-r-4193",
+  "price": 6890,
+  "cc": 399.0,
+  "ps": 45.0,
+  "kg": 159.0
+ },
+ {
+  "brand": "KTM",
+  "model": "390 SMC R",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/ktm/models/390-smc-r-4124",
+  "price": 6680,
+  "cc": 399.0,
+  "ps": 45.0,
+  "kg": 161.0
+ },
+ {
+  "brand": "KTM",
+  "model": "RC 390 MY23, MY24",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/ktm/models/rc-390-my23-my24-378",
+  "price": 6690,
+  "cc": 373.0,
+  "ps": 43.5,
+  "kg": 155.0
+ },
+ {
+  "brand": "MORBIDELLI",
+  "model": "F352",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/morbidelli/models/f352-4086",
+  "price": 4690,
+  "cc": 349.0,
+  "ps": 40.8,
+  "kg": 175.0
+ },
+ {
+  "brand": "MORBIDELLI",
+  "model": "T352X",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/morbidelli/models/t352x-4024",
+  "price": 4790,
+  "cc": 349.0,
+  "ps": 41.0,
+  "kg": 180.0
+ },
+ {
+  "brand": "MORBIDELLI",
+  "model": "T502X",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/morbidelli/models/t502x-4084",
+  "price": 5800,
+  "cc": 486.0,
+  "ps": 47.0,
+  "kg": 210.0
+ },
+ {
+  "brand": "PHELON  AND MOORE",
+  "model": "CAPETOWN 7S",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/phelon__and_moore/models/capetown-7?model=4544",
+  "price": 7490,
+  "cc": 693.0,
+  "ps": 74.0,
+  "kg": 240.0
+ },
+ {
+  "brand": "PHELON  AND MOORE",
+  "model": "CAPETOWN 7X",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/phelon__and_moore/models/capetown-7?model=4545",
+  "price": 7990,
+  "cc": 693.0,
+  "ps": 74.0,
+  "kg": 240.0
+ },
+ {
+  "brand": "QJMOTOR",
+  "model": "SRT 450RX",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/qjmotor/models/srt-450rx-4408",
+  "price": 5295,
+  "cc": 450.0,
+  "ps": 48.0,
+  "kg": 171.0
+ },
+ {
+  "brand": "QJMOTOR",
+  "model": "SRT 600SX",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/qjmotor/models/srt-600sx-3970",
+  "price": 5895,
+  "cc": 554.0,
+  "ps": 48.0,
+  "kg": 217.0
+ },
+ {
+  "brand": "QJMOTOR",
+  "model": "SRT 700S",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/qjmotor/models/srt-700?model=3522",
+  "price": 6695,
+  "cc": 698.0,
+  "ps": 70.0,
+  "kg": 238.0
+ },
+ {
+  "brand": "QJMOTOR",
+  "model": "SRT 700X",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/qjmotor/models/srt-700?model=3717",
+  "price": 6795,
+  "cc": 698.0,
+  "ps": 70.0,
+  "kg": 243.0
+ },
+ {
+  "brand": "QJMOTOR",
+  "model": "SRT 900SX",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/qjmotor/models/srt-900sx-3971",
+  "price": 7995,
+  "cc": 904.0,
+  "ps": 95.2,
+  "kg": 264.0
+ },
+ {
+  "brand": "QJMOTOR",
+  "model": "SRV 600V",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/qjmotor/models/srv-600v-4409",
+  "price": 6795,
+  "cc": null,
+  "ps": 70.0,
+  "kg": 228.0
+ },
+ {
+  "brand": "QJMOTOR",
+  "model": "SVT 650",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/qjmotor/models/svt-650?model=3099",
+  "price": 6995,
+  "cc": 645.0,
+  "ps": 76.2,
+  "kg": 234.0
+ },
+ {
+  "brand": "QJMOTOR",
+  "model": "SVT 650X",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/qjmotor/models/svt-650?model=3100",
+  "price": 6995,
+  "cc": 645.0,
+  "ps": 76.2,
+  "kg": 234.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "BEAR 650 BOARDWALK WHITE",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/bear-650?model=4054",
+  "price": 7590,
+  "cc": 648.0,
+  "ps": 47.4,
+  "kg": 216.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "BEAR 650 GOLDEN SHADOW",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/bear-650?model=4056",
+  "price": 7790,
+  "cc": 648.0,
+  "ps": 47.4,
+  "kg": 216.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "BEAR 650 PETROL GREEN",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/bear-650?model=3969",
+  "price": 7490,
+  "cc": 648.0,
+  "ps": 47.4,
+  "kg": 216.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "BEAR 650 TWO FOUR NINE",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/bear-650?model=4057",
+  "price": 7790,
+  "cc": 648.0,
+  "ps": 47.4,
+  "kg": 216.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "BEAR 650 WILD HONEY",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/bear-650?model=4055",
+  "price": 7690,
+  "cc": 648.0,
+  "ps": 47.4,
+  "kg": 216.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "CLASSIC 650 BLACK CHROME",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/classic-650?model=4078",
+  "price": 7490,
+  "cc": 647.0,
+  "ps": 47.0,
+  "kg": null
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "CLASSIC 650 VALLAM RED",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/classic-650?model=4076",
+  "price": 6990,
+  "cc": 647.0,
+  "ps": 47.0,
+  "kg": null
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "CONTINENTAL GT 650 MR. CLEAN",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/continental-gt-650?model=2483",
+  "price": 7690,
+  "cc": 647.0,
+  "ps": 47.4,
+  "kg": 214.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "CONTINENTAL GT 650 ROCKER RED",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/continental-gt-650?model=2479",
+  "price": 7290,
+  "cc": 647.0,
+  "ps": 47.4,
+  "kg": 214.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "GUERILLA 450 BRAVA BLUE",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/guerrilla-450?model=4074",
+  "price": 5590,
+  "cc": 452.0,
+  "ps": 40.0,
+  "kg": 185.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "GUERILLA 450 PLAYA BLACK",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/guerrilla-450?model=4072",
+  "price": 5490,
+  "cc": 452.0,
+  "ps": 40.0,
+  "kg": 185.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "GUERILLA 450 SHADOW ASH GREEN",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/guerrilla-450?model=4073",
+  "price": 5590,
+  "cc": 452.0,
+  "ps": 40.0,
+  "kg": 185.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "GUERILLA 450 SMOKE SILVER",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/guerrilla-450?model=4070",
+  "price": 5390,
+  "cc": 452.0,
+  "ps": 40.0,
+  "kg": 185.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "GUERILLA 450 SMOKE SILVER WITH TFT",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/guerrilla-450?model=4071",
+  "price": 5590,
+  "cc": 452.0,
+  "ps": 40.0,
+  "kg": 185.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "GUERRILLA 450",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/guerrilla-450-3785",
+  "price": 5490,
+  "cc": 452.0,
+  "ps": 40.0,
+  "kg": 185.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "HIMALAYAN 450 HANLE BLACK",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/himalayan-450?model=3241",
+  "price": 6190,
+  "cc": 451.0,
+  "ps": 40.02,
+  "kg": 198.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "HIMALAYAN 450 HANLE BLACK TUBELESS",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/himalayan-450?model=3243",
+  "price": 6390,
+  "cc": 451.0,
+  "ps": 40.02,
+  "kg": 198.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "HIMALAYAN 450 KAMET WHITE TUBELESS",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/himalayan-450?model=3242",
+  "price": 6390,
+  "cc": 451.0,
+  "ps": 40.02,
+  "kg": 198.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "HIMALAYAN 450 KAZA BROWN",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/himalayan-450?model=3238",
+  "price": 5890,
+  "cc": 451.0,
+  "ps": 40.0,
+  "kg": 198.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "HIMALAYAN 450 MANA BLACK",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/himalayan-450?model=4075",
+  "price": 6590,
+  "cc": 451.0,
+  "ps": 40.02,
+  "kg": 198.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "HIMALAYAN 450 POPPY BLUE",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/himalayan-450?model=3240",
+  "price": 5990,
+  "cc": 451.0,
+  "ps": 40.02,
+  "kg": 198.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "HIMALAYAN 450 SLATE SALT",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/himalayan-450?model=3239",
+  "price": 5990,
+  "cc": 451.0,
+  "ps": 40.02,
+  "kg": 198.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "INTERCEPTOR 650 BARCELONA BLUE",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/interceptor-650?model=2473",
+  "price": 7290,
+  "cc": 647.0,
+  "ps": 47.4,
+  "kg": 217.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "INTERCEPTOR 650 BLACK PEARL",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/interceptor-650?model=3317",
+  "price": 7290,
+  "cc": 647.0,
+  "ps": 47.4,
+  "kg": 217.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "INTERCEPTOR 650 BLACK RAY",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/interceptor-650?model=3318",
+  "price": 7290,
+  "cc": 647.0,
+  "ps": 47.4,
+  "kg": 217.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "INTERCEPTOR 650 CANYON RED",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/interceptor-650?model=2474",
+  "price": 6990,
+  "cc": 647.0,
+  "ps": 47.4,
+  "kg": 217.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "INTERCEPTOR 650 MARK2",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/interceptor-650?model=2478",
+  "price": 7490,
+  "cc": 647.0,
+  "ps": 47.4,
+  "kg": 217.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "INTERCEPTOR 650 SUNSET STRIP",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/interceptor-650?model=2477",
+  "price": 7190,
+  "cc": 647.0,
+  "ps": 47.4,
+  "kg": 217.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "SHOTGUN 650 GREEN DRILL",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/shotgun-650?model=3319",
+  "price": 7590,
+  "cc": 648.0,
+  "ps": 47.0,
+  "kg": 240.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "SHOTGUN 650 PLASMA BLUE",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/shotgun-650?model=3320",
+  "price": 7590,
+  "cc": 648.0,
+  "ps": 47.0,
+  "kg": 240.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "SHOTGUN 650 SHEET METAL GREY",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/shotgun-650?model=3321",
+  "price": 7490,
+  "cc": 648.0,
+  "ps": 47.0,
+  "kg": 240.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "SHOTGUN 650 STENCIL WHITE",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/shotgun-650?model=3322",
+  "price": 7690,
+  "cc": 648.0,
+  "ps": 47.0,
+  "kg": 240.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "SUPER METEOR 650 ASTRAL",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/super-meteor-650?model=2962",
+  "price": 7790,
+  "cc": 648.0,
+  "ps": 47.0,
+  "kg": 241.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "SUPER METEOR 650 CELESTIAL",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/super-meteor-650?model=2963",
+  "price": 8190,
+  "cc": 648.0,
+  "ps": 47.0,
+  "kg": 241.0
+ },
+ {
+  "brand": "ROYAL ENFIELD",
+  "model": "SUPER METEOR 650 INTERSTELLAR",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/royal_enfield/models/super-meteor-650?model=2964",
+  "price": 7990,
+  "cc": 648.0,
+  "ps": 47.0,
+  "kg": 241.0
+ },
+ {
+  "brand": "SUZUKI",
+  "model": "GSX-8S MY23",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/suzuki/models/gsx-8s?model=4350",
+  "price": 8195,
+  "cc": 776.0,
+  "ps": 81.8,
+  "kg": 202.0
+ },
+ {
+  "brand": "SUZUKI",
+  "model": "RM-Z 250",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/suzuki/models/rm-z-250-3181",
+  "price": 7995,
+  "cc": 249.0,
+  "ps": 40.0,
+  "kg": 106.0
+ },
+ {
+  "brand": "SUZUKI",
+  "model": "SV-7GX",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/suzuki/models/sv-7gx-4533",
+  "price": 8295,
+  "cc": 645.0,
+  "ps": 73.0,
+  "kg": 226.0
+ },
+ {
+  "brand": "SUZUKI",
+  "model": "V-STROM 650",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/suzuki/models/v-strom-650?model=643",
+  "price": 7995,
+  "cc": 645.0,
+  "ps": 71.0,
+  "kg": 213.0
+ },
+ {
+  "brand": "SWM",
+  "model": "HOKU 400",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/swm/models/hoku-400-3421",
+  "price": 5490,
+  "cc": 378.0,
+  "ps": 44.0,
+  "kg": 154.0
+ },
+ {
+  "brand": "SYM",
+  "model": "MAXSYM TL 508",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/sym/models/maxsym-tl-508-2532",
+  "price": 8395,
+  "cc": 508.0,
+  "ps": 46.0,
+  "kg": 227.0
+ },
+ {
+  "brand": "TRIUMPH",
+  "model": "SCRAMBLER 400 X",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/triumph/models/scrambler-400?model=3227",
+  "price": 5990,
+  "cc": 398.0,
+  "ps": 40.0,
+  "kg": 179.0
+ },
+ {
+  "brand": "TRIUMPH",
+  "model": "SCRAMBLER 400 XC",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/triumph/models/scrambler-400?model=4030",
+  "price": 6690,
+  "cc": 398.0,
+  "ps": 40.0,
+  "kg": 179.0
+ },
+ {
+  "brand": "TRIUMPH",
+  "model": "SPEED 400",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/triumph/models/speed-400-3226",
+  "price": 5490,
+  "cc": 398.0,
+  "ps": 40.0,
+  "kg": 170.0
+ },
+ {
+  "brand": "TRIUMPH",
+  "model": "THRUXTON 400",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/triumph/models/thruxton-400-4436",
+  "price": 6190,
+  "cc": 398.0,
+  "ps": 42.0,
+  "kg": 176.0
+ },
+ {
+  "brand": "TRIUMPH",
+  "model": "TRACKER 400",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/triumph/models/tracker-400-4437",
+  "price": 5990,
+  "cc": 398.0,
+  "ps": 42.0,
+  "kg": 173.0
+ },
+ {
+  "brand": "TRIUMPH",
+  "model": "TRIDENT 660 MY25",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/triumph/models/trident-660-81ps?model=2443",
+  "price": 7990,
+  "cc": 660.0,
+  "ps": 81.0,
+  "kg": 189.0
+ },
+ {
+  "brand": "TRIUMPH",
+  "model": "TRIDENT 660 TRIPLE TRIBUTE EDITION",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/triumph/models/trident-660-81ps?model=4112",
+  "price": 7990,
+  "cc": 660.0,
+  "ps": 81.0,
+  "kg": 189.0
+ },
+ {
+  "brand": "VOGE",
+  "model": "AC 525X",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/voge/models/ac-525x-3314",
+  "price": 5945,
+  "cc": 494.0,
+  "ps": 47.6,
+  "kg": 185.0
+ },
+ {
+  "brand": "VOGE",
+  "model": "DS 525X",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/voge/models/ds-525x-3315",
+  "price": 5795,
+  "cc": 494.0,
+  "ps": 48.0,
+  "kg": 192.0
+ },
+ {
+  "brand": "VOGE",
+  "model": "DS 625X",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/voge/models/ds-625x-3883",
+  "price": 6795,
+  "cc": 581.0,
+  "ps": 64.0,
+  "kg": 192.0
+ },
+ {
+  "brand": "VOGE",
+  "model": "SR450Χ",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/voge/models/sr450x-4421",
+  "price": 6795,
+  "cc": 398.0,
+  "ps": 43.5,
+  "kg": 220.0
+ },
+ {
+  "brand": "YAMAHA",
+  "model": "MT-03",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/yamaha/models/mt-03-1458",
+  "price": 5990,
+  "cc": 321.0,
+  "ps": 42.0,
+  "kg": 167.0
+ },
+ {
+  "brand": "YAMAHA",
+  "model": "MT 07",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/yamaha/models/mt-07?model=825",
+  "price": 8100,
+  "cc": 689.0,
+  "ps": 73.4,
+  "kg": 184.0
+ },
+ {
+  "brand": "YAMAHA",
+  "model": "YZF R3",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/yamaha/models/yzf-r3-2760",
+  "price": 7190,
+  "cc": 321.0,
+  "ps": 42.0,
+  "kg": 168.0
+ },
+ {
+  "brand": "ZONTES",
+  "model": "703F",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/zontes/models/703f-3847",
+  "price": 7595,
+  "cc": 699.0,
+  "ps": 95.2,
+  "kg": 241.0
+ },
+ {
+  "brand": "ZONTES",
+  "model": "703RR",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/zontes/models/703rr-4007",
+  "price": 8495,
+  "cc": 699.0,
+  "ps": 95.2,
+  "kg": 202.0
+ },
+ {
+  "brand": "ZONTES",
+  "model": "703T",
+  "url": "https://athenianrider.gr/en/buying-guide/brands/zontes/models/703t-4562",
+  "price": 7295,
+  "cc": 699.0,
+  "ps": 95.2,
+  "kg": null
+ }
+]
